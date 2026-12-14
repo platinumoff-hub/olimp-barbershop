@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Олимп · Барбершоп</title>
+<meta name="description" content="Генерала Соммера, 12-22. Мужские и детские стрижки, борода. Пока ждёте – кофе или чай.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Барбершоп в Калининграде, где помнят ваш стиль">
+<meta property="og:description" content="Генерала Соммера, 12-22. Мужские и детские стрижки, борода. Пока ждёте – кофе или чай.">
+<meta property="og:image" content="assets/hero.webp">
+<link rel="preload" as="image" href="assets/hero.webp" fetchpriority="high">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect x=%276%27 y=%276%27 width=%2720%27 height=%2720%27 rx=%275%27 fill=%27%232b2a31%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<style>
+:root { --c-canvas: #f4efe6; --c-surface: #fbf8f2; --c-ink: #23222a; --c-ink-soft: #625d66; --c-accent: #2b2a31; --c-accent-ink: #f6f1e8; --c-accent-deep: #2b2a31; --f-display: "Unbounded", "Arial Black", system-ui, sans-serif; --f-text: "Golos Text", "Segoe UI", system-ui, sans-serif; --h1k: 0.8; }
+</style>
+<link rel="stylesheet" href="style-prod.css">
+<style data-fz152>
+  .consent-note { margin: 12px 0 0; font-size: 1rem; line-height: 1.45; color: var(--c-ink-soft); }
+  .consent-note a, .s-foot a { color: var(--c-ink); text-underline-offset: .2em; }
+  .consent-note a { display: inline-block; padding: .6em 0; margin: -.6em 0; font-weight: 500; }
+  .s-foot a { display: inline-flex; align-items: center; min-height: 44px; }
+  .cookie { position: fixed; z-index: 60; left: max(12px, env(safe-area-inset-left, 0px)); right: max(12px, env(safe-area-inset-right, 0px));
+    bottom: calc(12px + env(safe-area-inset-bottom, 0px)); max-width: 40rem; margin-inline: auto 0;
+    display: flex; align-items: center; gap: 16px; padding: 14px 18px;
+    background: var(--c-surface); border: 1px solid var(--hair); border-radius: 14px; box-shadow: 0 12px 32px rgb(0 0 0 / .35);
+    font-size: 1rem; line-height: 1.45; color: var(--c-ink-soft); }
+  .cookie[hidden] { display: none; }
+  .cookie p { margin: 0; }
+  .cookie a { color: var(--c-ink); text-underline-offset: .2em; display: inline-block; padding: .6em 0; margin: -.6em 0; }
+  .cookie button { flex: none; min-height: 44px; padding: 0 1.4em; border: 0; border-radius: 999px; cursor: pointer; font: inherit; font-weight: 600;
+    background: var(--c-accent); color: var(--c-accent-ink); }
+  /* телефон и планшет: фото работы видно целиком над заголовком, а не тусклым фоном под текстом */
+  @media (max-width: 960px) {
+    .s-hero__bg { display: none; }
+    .s-hero__text { display: flex; flex-direction: column; }
+    .s-hero__photo { display: block; order: -1; margin: 0 0 22px; }
+    .s-hero__photo img { aspect-ratio: 4 / 3; object-position: 50% 40%; }
+  }
+  /* телефон боком: низкий экран, фото полосой, чтобы заголовок был виден сразу */
+  @media (orientation: landscape) and (max-height: 520px) { .s-hero__photo img { aspect-ratio: auto; height: 30svh; } }
+  /* читаемость (CLAUDE.md): текст не меньше 16 px, верхние метки не меньше 14 px, нажимаемое не меньше 44 px */
+  .s-chip, .s-btn, .s-dock .s-btn { min-height: 44px; }
+  .s-reviews__all, .s-contacts dd a, .s-foot a { display: inline-flex; align-items: center; min-height: 44px; }
+  @media (max-width: 960px) {
+    .s-chip span, .s-chip b, .s-bubble p, .s-steps__item p, .s-incl li, .s-promises p, .s-note, .s-rating, .s-reviews__who, .s-reviews__count,
+    .s-reviews__all, .s-board__name em, .s-board__price small, .s-photos figcaption, .s-contacts dt, .s-foot, .s-foot p, .s-foot a,
+    .consent-note, .consent-note a, .s-faq p, .s-btn, .s-dock .s-btn { font-size: 1rem; }
+    .s-board__price small { display: block; }
+    .s-eyebrow, .s-widget legend, .s-board__title, .s-bubble__label, .s-steps__n, .s-bar__brand { font-size: .875rem; }
+    .s-bar .s-btn--sm { font-size: .875rem; min-height: 44px; padding: 0 .9em; }
+  }
+  /* и на компьютере тоже: текст не меньше 16 px, метки не меньше 14 px, нажимаемое не меньше 44 px */
+  .s-rating, .s-chip span, .s-chip b, .s-bubble p, .s-btn, .s-send__note, .s-board__name em, .s-board__price small, .s-note, .s-steps__item p, .s-photos figcaption, figure figcaption,
+  .s-reviews__count, .s-reviews__all, .s-reviews__who, .s-foot, .s-foot p, .s-foot a, .s-bar__tel, .consent-note, .consent-note a, .s-reviews li p, .s-promises p { font-size: max(1rem, 1em); }
+  .s-eyebrow, .s-widget legend, .s-bubble__label, .s-board__title, .s-steps__n, .s-contacts dt, .s-bar .s-btn--sm { font-size: max(.875rem, 1em); }
+  .s-bar__tel { display: inline-flex; align-items: center; min-height: 44px; }
+  @media (max-width: 640px) { .s-bar__tel { display: none; } }
+  .consent-note a, .cookie a { padding: .75em 0; margin: -.75em 0; }
+  /* заголовки без переносов по слогам («согласо-ванной»): слово целиком уходит на новую строку */
+  h1, h2, h3 { -webkit-hyphens: manual !important; hyphens: manual !important; text-wrap: balance; }
+  @media (max-width: 640px) {
+    .cookie { gap: 12px; padding: 10px 12px 10px 14px; margin-inline: 0; bottom: calc(80px + env(safe-area-inset-bottom, 0px)); }
+  }
+</style>
+<meta name="robots" content="noindex">
+<style>.s-book-note{font-size:16px;line-height:1.5;color:var(--c-ink-soft);margin:4px 0 12px}.s-send{flex-wrap:wrap}.s-send .s-btn--wide{flex:1 0 100%}</style>
+</head>
+<body class="s-prod" id="top" data-wa="79114591312" data-tg="Cutcutbarbershop" data-max="">
+<header class="s-bar" data-s-bar>
+  <a class="s-bar__brand" href="#top"><i aria-hidden="true"></i>Олимп</a>
+  <div class="s-bar__right">
+    <a class="s-bar__tel" href="tel:+79114591312">+7 (911) 459-13-12</a>
+    <a class="s-btn s-btn--sm" href="#widget">Записаться</a>
+  </div>
+</header>
+<main>
+  <section class="s-hero">
+    <div class="s-hero__text">
+      <p class="s-eyebrow">Олимп · стрижка, борода, бритьё</p>
+      <h1>Барбершоп в Калининграде, где помнят ваш стиль</h1>
+      <p class="s-lead">Генерала Соммера, 12-22. Мужские и детские стрижки, борода. Пока ждёте – кофе или чай.</p>
+      <ul class="s-ticks"><li>5,0 на Яндекс.Картах, 177 оценок</li><li>Ежедневно 10:00–20:00</li><li>Мужская стрижка от 1600 ₽</li></ul>
+      <p class="s-rating"><b>5,0</b> на Яндекс.Картах · 144 отзыва</p>
+      <figure class="s-hero__photo"><img class="" src="assets/hero.webp" alt="Зал барбершопа «Олимп»: кресла, зеркала и мойка" loading="lazy" decoding="async" style="object-position:50% 65%"></figure>
+    </div>
+    <div class="s-hero__widget" id="widget"><form class="s-widget" data-olimp-book data-message="Здравствуйте! Хочу записаться в «Олимп»: {услуга}, {день} в {время}." onsubmit="return false">
+      <h2 class="s-widget__title">Запись в «Олимп»</h2>
+      <fieldset><legend>Услуга</legend>
+        <div class="s-chips s-chips--col"><label class="s-chip s-chip--row"><input type="radio" name="svc" value="0" data-name="Мужская стрижка" data-price="1600" data-from="" data-min="" checked><span>Мужская стрижка</span><b>1 600 ₽</b></label><label class="s-chip s-chip--row"><input type="radio" name="svc" value="1" data-name="Стрижка у топ-барбера" data-price="2000" data-from="" data-min=""><span>Стрижка у топ-барбера</span><b>2 000 ₽</b></label><label class="s-chip s-chip--row"><input type="radio" name="svc" value="2" data-name="Стрижка + борода" data-price="2200" data-from="" data-min=""><span>Стрижка + борода</span><b>2 200 ₽</b></label><label class="s-chip s-chip--row"><input type="radio" name="svc" value="3" data-name="Оформление бороды" data-price="1000" data-from="" data-min=""><span>Оформление бороды</span><b>1 000 ₽</b></label><label class="s-chip s-chip--row"><input type="radio" name="svc" value="4" data-name="Детская стрижка" data-price="1200" data-from="" data-min=""><span>Детская стрижка</span><b>1 200 ₽</b></label></div>
+      </fieldset>
+      <p class="s-book-note">Мастера и свободные окна – в онлайн-записи «Олимпа».</p>
+      <div class="s-send">
+        <a class="s-btn s-btn--wide" href="https://n1433045.yclients.ru/" target="_blank" rel="noopener">Выбрать мастера и время</a>
+        <a class="s-btn s-btn--ghost" href="https://wa.me/79114591312?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20%C2%AB%D0%9E%D0%BB%D0%B8%D0%BC%D0%BF%C2%BB." target="_blank" rel="noopener">WhatsApp</a>
+        <a class="s-btn s-btn--ghost" href="https://t.me/Cutcutbarbershop" target="_blank" rel="noopener">Telegram</a>
+      </div>
+      <p class="consent-note">Записываясь онлайн, вы соглашаетесь с <a href="policy.html">политикой обработки данных</a>.</p>
+      
+    </form></div>
+    <figure class="s-hero__bg" aria-hidden="true"><img class="" src="assets/hero.webp" alt="Зал барбершопа «Олимп»: кресла, зеркала и мойка" decoding="async" style="object-position:50% 65%" fetchpriority="high"></figure>
+  </section>
+
+  
+
+  <section class="s-section s-reveal" id="prices">
+    <header class="s-section__head"><h2>Прайс барбершопа</h2><p>Две ставки: у барбера и у топ-барбера.</p></header>
+    <div class="s-board"><div class="s-board__group">
+      <h3 class="s-board__title">Барбер</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Мужская стрижка</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">1 600 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Стрижка + оформление бороды</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 200 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Оформление бороды</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">1 000 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Детская стрижка</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">1 200 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Камуфляж седины<em>тонирование волос</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">1 200 ₽</span></li>
+      </ul>
+    </div>
+<div class="s-board__group">
+      <h3 class="s-board__title">Топ-барбер</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Мужская стрижка</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 000 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Стрижка + оформление бороды</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">3 000 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Оформление бороды</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">1 500 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Детская стрижка</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">1 500 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Камуфляж седины<em>тонирование волос</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">1 500 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Отец + сын</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">3 000 ₽</span></li>
+      </ul>
+    </div>
+<div class="s-board__group">
+      <h3 class="s-board__title">Дополнительно</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Депиляция воском<em>одна зона</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">100 ₽</span></li>
+      </ul>
+    </div></div>
+    <p class="s-note">Цены взяты с карточки на Яндекс.Картах – точную стоимость подтвердят при записи.</p>
+  </section>
+
+  <section class="s-section s-reveal">
+    <header class="s-section__head"><h2>Как проходит визит</h2></header>
+    <ol class="s-steps">
+      <li class="s-steps__item"><span class="s-steps__n">01</span><h3>Выбираете услугу</h3><p>Цены видны сразу в прайсе.</p></li>
+      <li class="s-steps__item"><span class="s-steps__n">02</span><h3>Мастер и время</h3><p>Выбираете в онлайн-записи.</p></li>
+      <li class="s-steps__item"><span class="s-steps__n">03</span><h3>Кофе или чай</h3><p>Предложат, пока ждёте.</p></li>
+      <li class="s-steps__item"><span class="s-steps__n">04</span><h3>Стрижка и борода</h3><p>Мастер выслушает пожелания и предложит варианты.</p></li>
+    </ol>
+  </section>
+
+  <section class="s-photos s-reveal" aria-label="Фото"><figure><img class="" src="assets/fasad.webp" alt="Вход в барбершоп «Олимп»: вывеска и витрина" loading="lazy" decoding="async"><figcaption>Наш вход</figcaption></figure><figure><img class="" src="assets/kresla.webp" alt="Рабочие кресла у зеркала" loading="lazy" decoding="async"><figcaption>Рабочие места</figcaption></figure><figure><img class="" src="assets/instrumenty.webp" alt="Ножницы и машинки барбера на коврике" loading="lazy" decoding="async"><figcaption>Инструменты</figcaption></figure></section>
+
+  <section class="s-section s-reveal">
+    <header class="s-section__head"><h2>За что хвалят в отзывах</h2></header>
+    <ul class="s-promises">
+      <li><h3>Слушают пожелания</h3><p>Пишут, что мастер изучил волосы и предложил варианты.</p></li>
+      <li><h3>Помнят, как стричь</h3><p>Гости отмечают внимание к деталям.</p></li>
+      <li><h3>Стригут детей</h3><p>Родители пишут, что сын едет на стрижку с удовольствием.</p></li>
+      <li><h3>Светло и уютно</h3><p>Хвалят атмосферу, чистоту и кофе.</p></li>
+    </ul>
+  </section>
+
+  <section class="s-section s-reveal">
+    <header class="s-section__head s-section__head--reviews"><h2>Отзывы с Яндекс.Карт</h2><p class="s-reviews__rating"><span class="s-reviews__num">5,0</span><span class="s-reviews__stars" style="--r: 5" aria-label="рейтинг 5,0 из 5"></span><span class="s-reviews__count">144 отзыва</span><a class="s-reviews__all" href="https://yandex.ru/maps/org/olimp/192383162901/" target="_blank" rel="noopener">Читать все отзывы на Яндекс.Картах</a></p></header>
+    <ul class="s-reviews">
+      <li><blockquote>«Уже довольно продолжительное время хожу к барберу Анатолию. Меня устраивает все: стрижка, оформление бороды и отношение к клиенту.»</blockquote><p class="s-reviews__who">Роман Садыков · 24 октября 2025</p></li>
+      <li><blockquote>«Отдельное спасибо мастеру Анатолию! Он не только профессионально проконсультировал, но и сделал стрижку именно так, как я представлял.»</blockquote><p class="s-reviews__who">Design h1sper · 22 октября 2025</p></li>
+      <li><blockquote>«Ходим с сыном только в этот барбершоп, очень светлый и уютный!»</blockquote><p class="s-reviews__who">Volkova · 18 марта 2026</p></li>
+    </ul>
+    <p class="s-note">Отзывы с карточки на Яндекс.Картах, без правок.</p>
+  </section>
+
+  <section class="s-section s-reveal">
+    <header class="s-section__head"><h2>Частые вопросы</h2></header>
+    <div class="s-faq"><details><summary>Стрижёте детей?</summary><p>Да. Детская стрижка – 1200 ₽ у барбера и 1500 ₽ у топ-барбера.</p></details><details><summary>Чем барбер отличается от топ-барбера?</summary><p>Это две ставки в прайсе: мужская стрижка 1600 ₽ и 2000 ₽. Мастера выбираете при записи.</p></details><details><summary>Как можно оплатить?</summary><p>Картой, наличными, переводом с карты или по QR-коду.</p></details><details><summary>Где вы находитесь?</summary><p>Калининград, улица Генерала Соммера, 12-22, первый этаж. Работаем ежедневно с 10:00 до 20:00.</p></details></div>
+  </section>
+
+  <section class="s-section s-final s-reveal" id="contacts">
+    <header class="s-section__head"><h2>Запишитесь к своему барберу</h2></header>
+    <div class="s-contacts">
+      <dl>
+        <div><dt>Адрес</dt><dd>ул. Генерала Соммера, 12-22, Калининград</dd></div>
+        <div><dt>Часы</dt><dd>Ежедневно 10:00–20:00</dd></div>
+        <div><dt>Телефон</dt><dd><a href="tel:+79114591312">+7 (911) 459-13-12</a></dd></div>
+      </dl>
+      <div class="s-contacts__actions">
+        <a class="s-btn" href="#widget">Записаться</a>
+        <a class="s-btn s-btn--ghost" href="https://wa.me/79114591312?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20%C2%AB%D0%9E%D0%BB%D0%B8%D0%BC%D0%BF%C2%BB." target="_blank" rel="noopener">WhatsApp</a>
+        <a class="s-btn s-btn--ghost" href="https://t.me/Cutcutbarbershop" target="_blank" rel="noopener">Telegram</a>
+      </div>
+      <p class="consent-note">Нажимая кнопку записи и отправляя сообщение, вы соглашаетесь с <a href="policy.html">политикой обработки данных</a>.</p>
+    </div>
+  </section>
+</main>
+<footer class="s-foot"><p>Олимп · Калининград</p><p>Олимп – барбершоп. Калининград, ул. Генерала Соммера, 12-22</p><p><a href="policy.html">Политика обработки персональных данных</a></p></footer>
+<nav class="s-dock" aria-label="Быстрая связь"><a class="s-btn" href="#widget">Записаться</a><a class="s-btn s-btn--ghost" href="tel:+79114591312">Позвонить</a></nav>
+<div class="cookie" id="cookie" role="region" aria-label="Уведомление о cookie" hidden>
+  <p>Сайт использует файлы cookie, чтобы работать удобнее. Продолжая, вы соглашаетесь с этим. Подробнее в <a href="policy.html">политике</a>.</p>
+  <button type="button" data-cookie-ok>Понятно</button>
+</div>
+<script src="style.js" defer></script>
+<script>
+  // Уведомление о cookie: показываем, пока человек не нажал «Понятно».
+  (function () {
+    var box = document.getElementById("cookie"), key = "cookie-ok";
+    try { if (localStorage.getItem(key)) return; } catch (e) {}
+    box.hidden = false;
+    box.querySelector("[data-cookie-ok]").addEventListener("click", function () {
+      box.hidden = true; try { localStorage.setItem(key, "1"); } catch (e) {}
+    });
+  })();
+</script>
+</body>
+</html>
